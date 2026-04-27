@@ -1,0 +1,61 @@
+Birth years of directors based on their importance for the North-Eastern Europe
+countries = [
+    'France', 'UK', 'Italy', 'Germany', 'Spain', 'Sweden', 
+    'Denmark', 'Belgium', 'Portugal', 'Austria', 'Ireland', 'Finland', 
+    'Switzerland', 'Netherlands', 'Norway', 'Iceland'
+]
+Birth years of directors based on their importance for the CIS
+countries = [
+    'Russia', 'Ukraine', 'Georgia', 'Armenia', 'Kazakhstan', 'Kyrgyzstan',
+    'Belarus', 'Azerbaijan', 'Turkmenistan', 'Tajikistan', 'Moldova', 'Uzbekistan'
+]
+
+Birth years of directors based on their importance for the Asia-Oceania
+countries = [
+    'Japan', 'South Korea', 'Australia', 'New Zealand', 'Thailand',
+    'Philippines', 'Indonesia', 'Vietnam', 'Bangladesh', 'Cambodia',
+    'Sri Lanka', 'Nepal', 'Mongolia', 'Singapore', 'Malaysia'
+]
+
+Birth years of directors based on their importance for the "Chinese World"
+countries = [
+    'China', 'Taiwan', 'Hong Kong'
+]
+
+Birth years of directors based on their importance for the Latin America
+countries = [
+    'Brazil', 'Mexico', 'Argentina', 'Chile', 'Cuba', 'Colombia', 'Bolivia',
+    'Peru', 'Paraguay', 'Jamaica', 'Uruguay', 'Haiti', 'Venezuela', 'Ecuador', 'Guatemala'
+]
+
+Birth years of directors according to their importance for Scandinavia
+countries = [
+    'Sweden', 'Denmark', 'Finland', 'Estonia', 'Norway',
+    'Lithuania', 'Latvia', 'Iceland'
+]
+
+Birth years of directors according to their importance for South-Eastern Europe
+countries = [
+    'Poland', 'Hungary', 'Czech', 'Romania', 'Serbia', 'Ukraine', 'Greece',
+    'Slovakia', 'Croatia', 'Belarus', 'Macedonia', 'Bosnia and Herzegovina',
+    'Moldova', 'Kosovo', 'Slovenia'
+]
+
+Birth years of directors based on their importance for  Middle East
+countries = [
+    'Iran', 'Turkey', 'Israel', 'Egypt', 'Palestine', 'Syria',
+    'Lebanon', 'Pakistan', 'Iraq', 'Saudi Arabia', 'Jordan', 'Afghanistan'
+]
+
+Birth years of directors based on their importance for Africa
+countries = [
+    'Senegal', 'Egypt', 'Mali', 'Mauritania', 'Algeria', 'Burkina Faso',
+    'Angola', 'Chad', 'Ghana', 'Ethiopia', 'Ivory Coast', 'Tunis',
+    'Lesotho', 'South Africa', 'Niger', 'Cameroon', 'Zambia', 'Morocco',
+    'Congo', 'Nigeria', 'Kenya', 'Sudan', 'Libya', 'Mozambique', 'Zimbabwe', 'Rwanda'
+]
+
+Birth years of directors based on their importance for the "English world"
+countries = [
+    'USA', 'UK', 'Canada', 'Australia', 'New Zealand', 'Ireland'
+]
